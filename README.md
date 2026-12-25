@@ -1,4 +1,4 @@
-<h1 align="center">Hi. I'm Zaheer 👋</h1>
+<h1 align="center">Hi. I'm Saiba 👋</h1>
 
 
 <h4 align="center">Open-Source Development with JS, Python and PHP ❤️<br> & I like working on new ideas</h4>
@@ -7,13 +7,7 @@
 
 
 # 💫 About Me
-🔭 I’m currently working as a Software Engineer at <a href="https://csofts.com">cSofts Inc.</a><br>🌱 I’m currently learning Back-End Development<br>👯 I’m looking to collaborate<br>🤝  I’m looking so much focused<br>💬 Ask me about anything. I'll try my best to answer it. 😁<br>📫 How to reach me: whatsapp +923126910010<br>😄 Facebook : https://www.facebook.com/dashing.mza<br>⚡ Do follow or connect with me; I'm open to suggestions and collaborations.
-
-
-## 🌐 Connect
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dashing.mza)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/dashing_zb)
-
+🔭 I’m currently working as a Software Engineer at <a href="https://csofts.com">cSofts Inc.</a><br>🌱 I’m currently learning Back-End Development<br>👯 I’m looking to collaborate<br>🤝  I’m looking so much focused<br>💬 Ask me about anything. I'll try my best to answer it. 😁<br>⚡ Do follow or connect with me; I'm open to suggestions and collaborations.
 
 
 ## 💻 Tech Stack
